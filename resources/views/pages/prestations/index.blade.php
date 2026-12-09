@@ -16,6 +16,7 @@
                     <a class="btn btn--red btn--big" href="tel:+33627997646"><svg class="ic ic--fill" aria-hidden="true"><use href="#i-phone"></use></svg>06 27 99 76 46</a>
                     <a class="btn btn--line btn--big" href="{{ route('contact') }}#demande"><svg class="ic" aria-hidden="true"><use href="#i-sms"></use></svg>Demande par SMS</a>
                 </div>
+                <a class="rge-tag" href="{{ route('prestations.climatisation') }}" data-offre-open><img src="{{ asset('assets/img/rg/offre/rge-qualipac.webp') }}" width="600" height="361" alt=""><span><strong>Entreprise RGE QualiPAC</strong>Aides possibles pour votre pompe à chaleur</span></a>
             </div>
             <figure class="page-head__photo" data-reveal>
                 <img src="{{ asset('assets/img/rg/chantiers/sdb-vasque-800.webp') }}" width="600" height="800" alt="Salle de bains avec meuble vasque suspendu, réalisée par RG Plomberie" fetchpriority="high">
@@ -74,4 +75,5 @@
             </div>
         </div>
     </section>
+    @include('partials.offre-popup')
 @endsection

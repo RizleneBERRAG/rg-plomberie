@@ -13,6 +13,7 @@
                 <h1>Un besoin, un projet ? <em>Parlons-en.</em></h1>
                 <p class="page-head__lead">Pour une urgence, appelez. Pour le reste, envoyez votre demande par SMS en vingt secondes : l’artisan vous rappelle. Le devis est gratuit.</p>
                 <div class="actions"><a class="btn btn--red btn--big" href="tel:+33627997646"><svg class="ic ic--fill" aria-hidden="true"><use href="#i-phone"></use></svg>06 27 99 76 46</a></div>
+                <a class="rge-tag" href="{{ route('prestations.climatisation') }}" data-offre-open><img src="{{ asset('assets/img/rg/offre/rge-qualipac.webp') }}" width="600" height="361" alt=""><span><strong>Entreprise RGE QualiPAC</strong>Aides possibles pour votre pompe à chaleur</span></a>
             </div>
         </div>
     </section>

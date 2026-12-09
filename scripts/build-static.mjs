@@ -117,8 +117,16 @@ function resolveHelpers(content) {
         .replace(/\{\{\s*date\('d\/m\/Y'\)\s*\}\}/g, "01/10/2026");
 }
 
+// Remplace chaque ligne « @include('dossier.vue') » par la vue Blade correspondante, sans ses commentaires {{-- --}}.
+function resolveIncludes(content) {
+    return content.replace(/^[ \t]*@include\('([a-z0-9._-]+)'\)[ \t]*$/gm, function (_, name) {
+        const file = path.join(viewsDirectory, ...name.split(".")) + ".blade.php";
+        return fs.readFileSync(file, "utf8").replace(/\{\{--[\s\S]*?--\}\}[ \t]*\r?\n?/g, "").trimEnd();
+    });
+}
+
 function preparePageContent(blade, page) {
-    let content = extractContent(blade);
+    let content = resolveIncludes(extractContent(blade));
 
     content = content
         .replace(/<!-- STATIC-REMOVE-START -->[\s\S]*?<!-- STATIC-REMOVE-END -->/g, "")
@@ -176,6 +184,12 @@ function staticSchema() {
         areaServed: cities.map(function (city) {
             return { "@type": "City", name: city };
         }),
+        hasCredential: {
+            "@type": "EducationalOccupationalCredential",
+            name: "RGE QualiPAC",
+            credentialCategory: "Qualification RGE (Reconnu garant de l'environnement) pour l'installation de pompes à chaleur",
+            recognizedBy: { "@type": "Organization", name: "Qualit'EnR" }
+        },
         hasMap: "https://www.google.com/maps/search/?api=1&query=RG+Plomberie+Janneyrias",
         sameAs: ["https://g.page/r/CcS2Cbh39mnoEAE"]
     };
@@ -310,7 +324,7 @@ function copyAssets() {
         copy(path.join(publicDirectory, relativePath), path.join(docsDirectory, relativePath));
     });
 
-    ["web", "chantiers", "prestations", "vitrine", "avant-apres"].forEach(function (folder) {
+    ["web", "chantiers", "prestations", "vitrine", "avant-apres", "offre"].forEach(function (folder) {
         fs.cpSync(
             path.join(publicDirectory, "assets", "img", "rg", folder),
             path.join(docsDirectory, "assets", "img", "rg", folder),

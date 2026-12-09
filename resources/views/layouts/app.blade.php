@@ -29,7 +29,7 @@
     <meta name="twitter:card" content="summary_large_image">
 
     <script>document.documentElement.classList.add("js");</script>
-    <link rel="stylesheet" href="{{ asset('assets/css/rg-site.css') }}?v=20261003a">
+    <link rel="stylesheet" href="{{ asset('assets/css/rg-site.css') }}?v=20261209a">
 
     @php
         $businessSchema = [
@@ -99,7 +99,7 @@
         <div class="top__strip">
             <div class="wrap top__strip-in">
                 <p class="top__status" data-open-status data-nosnippet><span class="top__dot" aria-hidden="true"></span><span data-open-text>Du lundi au samedi, dès 7 h 30</span></p>
-                <p class="top__zone">Plombier chauffagiste à Janneyrias · Lyon et Est lyonnais</p>
+                <p class="top__zone">Plombier chauffagiste RGE QualiPAC · Janneyrias · Lyon et Est lyonnais</p>
                 <a class="top__score" href="{{ route('avis') }}"><span aria-hidden="true">★</span> 4,9/5<span class="top__score-more"> · 67 avis Google</span></a>
                 <p class="top__free">Devis gratuit</p>
             </div>
@@ -209,6 +209,7 @@
             <div class="foot__brand">
                 <a class="foot__logo" href="{{ route('home') }}" aria-label="RG Plomberie, accueil"><img src="{{ asset('assets/img/rg/logo-rg-plomberie-detoure.webp') }}" width="480" height="222" alt="" loading="lazy"></a>
                 <p>Plombier chauffagiste à Lyon et dans l’Est lyonnais depuis 2017.</p>
+                <a class="foot__rge" href="{{ route('prestations.climatisation') }}" data-offre-open><img src="{{ asset('assets/img/rg/offre/rge-qualipac.webp') }}" width="600" height="361" alt="RGE QualiPAC" loading="lazy"><span>Entreprise RGE QualiPAC<br>Pompes à chaleur</span></a>
             </div>
             <dl class="foot__info">
                 <div><dt>Téléphone</dt><dd><a class="foot__phone" href="tel:+33627997646">06 27 99 76 46</a><span>Devis gratuit</span></dd></div>
@@ -236,6 +237,6 @@
 
     <div class="callbar"><a href="tel:+33627997646">Appeler</a><a href="{{ route('contact') }}#demande">Demande par SMS</a></div>
 
-    <script src="{{ asset('assets/js/rg-site.js') }}?v=20261118a" defer></script>
+    <script src="{{ asset('assets/js/rg-site.js') }}?v=20261209a" defer></script>
 </body>
 </html>

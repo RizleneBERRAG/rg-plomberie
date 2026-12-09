@@ -16,6 +16,7 @@
                         <a class="btn btn--line btn--big" href="tel:+33627997646"><svg class="ic ic--fill" aria-hidden="true"><use href="#i-phone"></use></svg>06 27 99 76 46</a>
                     </div>
                     <a class="hero__rating" href="{{ route('avis') }}" data-intro style="--i: 7"><span class="hero__stars" aria-hidden="true">★★★★★</span><strong>4,9/5</strong><span>sur 67 avis Google</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+                    <a class="rge-tag rge-tag--light" href="{{ route('prestations.climatisation') }}" data-offre-open data-intro style="--i: 8"><img src="{{ asset('assets/img/rg/offre/rge-qualipac.webp') }}" width="600" height="361" alt=""><span><strong>Entreprise RGE QualiPAC</strong>Aides possibles pour votre pompe à chaleur</span></a>
                 </div>
             </div>
             <figure class="hero__case">
@@ -364,4 +365,5 @@
             </div>
         </div>
     </section>
+    @include('partials.offre-popup')
 @endsection

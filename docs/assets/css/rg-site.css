@@ -1481,3 +1481,34 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -0.02em; l
     .hero__trust strong { font-size: 0.92rem; }
     .hero__trust small { font-size: 0.74rem; }
 }
+
+/* Pop-up de l'offre pompe à chaleur (09/12/2026) */
+.offre-pop { width: min(92vw, 520px); max-height: 94vh; padding: 0; color: var(--ink); background: #fff; border: 0; border-radius: 8px; overflow: auto; box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.6); }
+.offre-pop::backdrop { background: rgba(14, 14, 16, 0.72); }
+.offre-pop[open] { animation: offre-in 420ms var(--ease) both; }
+@keyframes offre-in { from { opacity: 0; transform: translateY(24px) scale(0.97); } to { opacity: 1; transform: none; } }
+.offre-pop__box { position: relative; }
+.offre-pop__img { display: block; width: 100%; height: auto; max-height: calc(94vh - 130px); object-fit: contain; background: #0e0e10; }
+.offre-pop__close { position: absolute; top: 10px; right: 10px; z-index: 1; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; color: #fff; background: rgba(14, 14, 16, 0.78); border: 0; border-radius: 50%; cursor: pointer; transition: background 200ms ease; }
+.offre-pop__close:hover { background: var(--red); }
+.offre-pop__close .ic { width: 20px; height: 20px; stroke-width: 2.4; }
+.offre-pop__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px 12px 0; }
+.offre-pop__actions .btn { padding: 12px 10px; }
+.offre-pop__never { display: block; margin: 10px auto 0; padding: 4px 8px; color: var(--ink); font: inherit; font-size: 0.82rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; background: none; border: 0; cursor: pointer; }
+.offre-pop__never:hover { color: var(--red); }
+.offre-pop__note { margin: 0; padding: 6px 14px 12px; color: var(--muted); font-size: 0.72rem; line-height: 1.4; }
+@media (prefers-reduced-motion: reduce) { .offre-pop[open] { animation: none; } }
+
+/* Pastille RGE QualiPAC : en-têtes sombres par défaut, variante claire pour l'accueil et l'entreprise */
+.rge-tag { display: flex; width: fit-content; align-items: center; gap: 12px; margin-top: 22px; color: rgba(255, 255, 255, 0.72); font-size: 0.86rem; line-height: 1.35; text-decoration: none; }
+.rge-tag img { flex: none; width: 86px; height: auto; padding: 4px 6px; background: #fff; border-radius: 5px; }
+.rge-tag strong { display: block; color: #fff; font-family: Archivo, sans-serif; font-size: 0.98rem; font-weight: 800; transition: color 200ms ease; }
+.rge-tag:hover strong { color: var(--red-l); }
+.rge-tag--light { color: var(--muted); }
+.rge-tag--light img { border: 1px solid var(--line); }
+.rge-tag--light strong { color: var(--ink); }
+.rge-tag--light:hover strong { color: var(--red); }
+.foot__rge { display: inline-flex; align-items: center; gap: 12px; margin-top: 18px; }
+.foot__rge img { width: 110px; height: auto; padding: 5px 7px; background: #fff; border-radius: 5px; }
+.foot__rge span { color: rgba(255, 255, 255, 0.8); font-size: 0.84rem; line-height: 1.4; }
+

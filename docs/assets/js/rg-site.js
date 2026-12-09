@@ -1079,6 +1079,57 @@
         }
     }, true);
 
+    /* Pop-up de l'offre pompe à chaleur : 5 secondes après chaque chargement de page, sauf si le visiteur a choisi « Ne plus afficher » */
+
+    var offerPop = document.querySelector("[data-offre-pop]");
+
+    if (offerPop && typeof offerPop.showModal === "function") {
+        var offerKey = "rg-offre-masquee";
+
+        var offerHidden = function () {
+            try { return localStorage.getItem(offerKey) === "1"; } catch (error) { return false; }
+        };
+
+        var openOffer = function () {
+            if (offerPop.open) {
+                return;
+            }
+            var poster = offerPop.querySelector("img");
+            var show = function () {
+                if (!offerPop.open) {
+                    offerPop.showModal();
+                }
+            };
+            // L'affiche est chargée avant l'ouverture, pour ne pas montrer un cadre vide.
+            poster.loading = "eager";
+            (poster.decode ? poster.decode() : Promise.resolve()).then(show, show);
+        };
+
+        offerPop.addEventListener("click", function (event) {
+            if (event.target === offerPop) {
+                offerPop.close();
+            }
+        });
+        offerPop.querySelector("[data-offre-close]").addEventListener("click", function () {
+            offerPop.close();
+        });
+        // Le choix est gardé dans le navigateur du visiteur ; les pastilles RGE rouvrent quand même l'offre.
+        offerPop.querySelector("[data-offre-never]").addEventListener("click", function () {
+            try { localStorage.setItem(offerKey, "1"); } catch (error) { /* stockage indisponible */ }
+            offerPop.close();
+        });
+        document.querySelectorAll("[data-offre-open]").forEach(function (link) {
+            link.addEventListener("click", function (event) {
+                event.preventDefault();
+                openOffer();
+            });
+        });
+
+        if (!offerHidden()) {
+            window.setTimeout(openOffer, 5000);
+        }
+    }
+
     /* Demande par SMS */
 
     function element(tag, className, text) {
