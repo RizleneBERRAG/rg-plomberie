@@ -15,7 +15,7 @@
                         <a class="btn btn--red btn--big" href="#demande">Décrire mon projet <svg class="ic hero__up" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
                         <a class="btn btn--line btn--big" href="tel:+33627997646"><svg class="ic ic--fill" aria-hidden="true"><use href="#i-phone"></use></svg>06 27 99 76 46</a>
                     </div>
-                    <a class="hero__rating" href="{{ route('avis') }}" data-intro style="--i: 7"><span class="hero__stars" aria-hidden="true">★★★★★</span><strong>4,9/5</strong><span>sur 67 avis Google</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+                    <a class="hero__rating" href="{{ route('avis') }}" data-intro style="--i: 7"><span class="hero__stars" aria-hidden="true">★★★★★</span><strong>4,9/5</strong><span>sur plus de 60 avis Google</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
                     <a class="rge-tag rge-tag--light" href="{{ route('prestations.climatisation') }}" data-offre-open data-intro style="--i: 8"><img src="{{ asset('assets/img/rg/offre/rge-qualipac.webp') }}" width="600" height="361" alt=""><span><strong>Entreprise RGE QualiPAC</strong>Aides possibles pour votre pompe à chaleur</span></a>
                 </div>
             </div>
@@ -231,7 +231,7 @@
                     <p class="reviews__label">Note Google</p>
                     <p class="reviews__note"><strong>4,9</strong><span>/5</span></p>
                     <p class="reviews__stars" aria-hidden="true">★★★★★</p>
-                    <p class="reviews__count">Sur 67 avis publiés par ses clients sur Google.</p>
+                    <p class="reviews__count">Sur plus de 60 avis publiés par ses clients sur Google.</p>
                     <a class="btn btn--red reviews__btn" href="https://www.google.com/maps/search/?api=1&amp;query=RG+Plomberie+Janneyrias" target="_blank" rel="noopener noreferrer">Lire les avis sur Google <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
                 </div>
                 <figure class="review review--big">

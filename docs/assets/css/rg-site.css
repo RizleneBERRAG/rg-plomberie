@@ -1494,6 +1494,11 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -0.02em; l
 .offre-pop__close .ic { width: 20px; height: 20px; stroke-width: 2.4; }
 .offre-pop__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 12px 12px 0; }
 .offre-pop__actions .btn { padding: 12px 10px; }
+.offre-pop__actions .btn--red { white-space: nowrap; }
+@media (max-width: 480px) {
+    .offre-pop__actions { grid-template-columns: auto 1fr; }
+    .offre-pop__actions .btn { gap: 6px; padding: 12px 8px; font-size: 0.92rem; }
+}
 .offre-pop__never { display: block; margin: 10px auto 0; padding: 4px 8px; color: var(--ink); font: inherit; font-size: 0.82rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; background: none; border: 0; cursor: pointer; }
 .offre-pop__never:hover { color: var(--red); }
 .offre-pop__note { margin: 0; padding: 6px 14px 12px; color: var(--muted); font-size: 0.72rem; line-height: 1.4; }

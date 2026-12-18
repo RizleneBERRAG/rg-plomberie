@@ -80,7 +80,7 @@
                         <div><dt>Création</dt><dd>2017</dd></div>
                         <div><dt>Siège</dt><dd>4 B chemin de la Batterie, 38280 Janneyrias</dd></div>
                         <div><dt>Activités</dt><dd>Plomberie, chauffage, climatisation, pompe à chaleur, VMC, dépannage</dd></div>
-                        <div><dt>Avis Google</dt><dd>4,9/5 sur 67 avis</dd></div>
+                        <div><dt>Avis Google</dt><dd>4,9/5 sur plus de 60 avis</dd></div>
                 </dl>
             </div>
             <figure class="idcard__photo" data-reveal>

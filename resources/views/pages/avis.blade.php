@@ -1,6 +1,6 @@
 @extends('layouts.app', [
     'title' => 'Avis clients — RG Plomberie, 4,9/5 sur Google',
-    'description' => 'RG Plomberie est noté 4,9/5 sur Google avec 67 avis. Découvrez ce que disent les clients et consultez tous les avis à leur source.'
+    'description' => 'RG Plomberie est noté 4,9/5 sur Google avec plus de 60 avis. Découvrez ce que disent les clients et consultez tous les avis à leur source.'
 ])
 
 @section('content')
@@ -10,14 +10,14 @@
             <div data-reveal>
                 <nav class="crumbs" aria-label="Fil d’Ariane"><a href="{{ route('home') }}">Accueil</a><span aria-hidden="true">/</span><span>Avis clients</span></nav>
                 <p class="kicker">Avis clients</p>
-                <h1>4,9/5 sur Google, <em>67 avis</em>.</h1>
+                <h1>4,9/5 sur Google, <em>plus de 60 avis</em>.</h1>
                 <p class="page-head__lead">Les avis sont publiés par les clients sur la fiche Google de RG Plomberie. En voici quelques-uns ; tous les autres sont à lire à la source.</p>
                 <div class="actions"><a class="btn btn--red btn--big" href="https://www.google.com/maps/search/?api=1&amp;query=RG+Plomberie+Janneyrias" target="_blank" rel="noopener noreferrer">Lire tous les avis sur Google <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
             </div>
             <div class="score-tile" data-reveal>
                 <strong>4,9<small>/5</small></strong>
                 <span class="stars" aria-hidden="true">★★★★★</span>
-                <p>67 avis clients sur Google</p>
+                <p>Plus de 60 avis clients sur Google</p>
             </div>
         </div>
     </section>

@@ -29,7 +29,7 @@
     <meta name="twitter:card" content="summary_large_image">
 
     <script>document.documentElement.classList.add("js");</script>
-    <link rel="stylesheet" href="{{ asset('assets/css/rg-site.css') }}?v=20261209a">
+    <link rel="stylesheet" href="{{ asset('assets/css/rg-site.css') }}?v=20261218a">
 
     @php
         $businessSchema = [
@@ -100,7 +100,7 @@
             <div class="wrap top__strip-in">
                 <div class="top__status" data-open-status data-nosnippet><span class="top__dot" aria-hidden="true"></span><span data-open-text>Du lundi au samedi, dès 7 h 30</span></div>
                 <p class="top__zone">Plombier chauffagiste RGE QualiPAC · Janneyrias · Lyon et Est lyonnais</p>
-                <a class="top__score" href="{{ route('avis') }}"><span aria-hidden="true">★</span> 4,9/5<span class="top__score-more"> · 67 avis Google</span></a>
+                <a class="top__score" href="{{ route('avis') }}"><span aria-hidden="true">★</span> 4,9/5<span class="top__score-more"> · plus de 60 avis Google</span></a>
                 <p class="top__free">Devis gratuit</p>
             </div>
         </div>

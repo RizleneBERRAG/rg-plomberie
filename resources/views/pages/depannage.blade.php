@@ -19,7 +19,7 @@
                 <ul class="dep-perks">
                     <li><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg>Devis gratuit</li>
                     <li><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg>Intervention le jour même*</li>
-                    <li><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg>4,9/5 sur Google <small>(67 avis)</small></li>
+                    <li><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg>4,9/5 sur Google <small>(plus de 60 avis)</small></li>
                 </ul>
                 <p class="dep-fine">* Selon le planning et votre secteur.</p>
             </div>
@@ -156,7 +156,7 @@
                     <p class="reviews__label">Note Google</p>
                     <p class="reviews__note"><strong>4,9</strong><span>/5</span></p>
                     <p class="reviews__stars" aria-hidden="true">★★★★★</p>
-                    <p class="reviews__count">Sur 67 avis publiés par ses clients sur Google.</p>
+                    <p class="reviews__count">Sur plus de 60 avis publiés par ses clients sur Google.</p>
                     <a class="btn btn--red reviews__btn" href="https://www.google.com/maps/search/?api=1&amp;query=RG+Plomberie+Janneyrias" target="_blank" rel="noopener noreferrer">Lire les avis sur Google <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
                 </div>
                 <figure class="review review--big">
